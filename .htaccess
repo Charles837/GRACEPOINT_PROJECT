@@ -1,0 +1,3 @@
+<FilesMatch "^secrets(\.example)?\.php$">
+    Require all denied
+</FilesMatch>

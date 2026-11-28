@@ -1,0 +1,6 @@
+secrets.php
+.env
+*.sqlite
+*.sqlite-*
+UPLOAD.zip
+EMAIL_UPDATE.zip
